@@ -1,0 +1,5 @@
+# Whisker only: Rust's bundled LLD. The dlltool on this PC is LLVM's, and GNU ld
+# leaves some imports from its libraries unbound (crash in windows >= 0.61).
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld"
+rustflags = ["-C", "linker-flavor=ld.lld", "-C", "link-self-contained=yes"]

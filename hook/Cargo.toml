@@ -1,0 +1,21 @@
+[package]
+name = "whisker-hook"
+description = "Relays Claude Code (and other agents') hook events to Whisker over a named pipe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "whisker-hook"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"
+windows = { version = "0.101", features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_Security_Authorization",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_Pipes",
+  "Win32_System_Threading",
+] }

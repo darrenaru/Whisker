@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0" stop-color="#1C1B22"/>
+      <stop offset="0.55" stop-color="#0B0B0F"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="inner" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#F1EEFB" stop-opacity="0.12"/>
+      <stop offset="0.7" stop-color="#F1EEFB" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F1EEFB" stop-opacity="0.45"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="16" result="wide"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="tight"/>
+      <feMerge>
+        <feMergeNode in="wide"/>
+        <feMergeNode in="tight"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <path id="head" d="M206 180 Q256 166 306 180 L360 133 Q379 116 383 137 L390 233 C404 255 415 280 414 300 C412 352 340 385 256 385 C172 385 100 352 98 300 C97 280 108 255 122 233 L129 137 Q133 116 152 133 Z"/>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bg)"/>
+  <!-- Pendar lembut di dalam kepala -->
+  <use href="#head" fill="url(#inner)" filter="url(#soft)"/>
+  <!-- Garis neon kepala kucing dan mata -->
+  <g filter="url(#glow)" fill="#F1EEFB">
+    <use href="#head" fill="none" stroke="#F1EEFB" stroke-width="26" stroke-linejoin="round"/>
+    <ellipse cx="198" cy="276" rx="16" ry="24"/>
+    <ellipse cx="314" cy="276" rx="16" ry="24"/>
+  </g>
+</svg>
