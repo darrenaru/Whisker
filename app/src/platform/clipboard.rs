@@ -366,7 +366,7 @@ mod live {
         let rgba: Vec<u8> = (0..5 * 3).flat_map(|i| [i as u8 * 10, 200, 30, 255]).collect();
         assert!(set_image(5, 3, &rgba));
         assert_eq!(read(), Some(Content::Image { w: 5, h: 3, rgba }));
-        let files = vec!["C:\\Whisker\\NOTICE.md".to_string(), "C:\\Whisker\\Cargo.toml".to_string()];
+        let files = vec!["C:\\Whisker\\THIRD-PARTY-LICENSES.md".to_string(), "C:\\Whisker\\Cargo.toml".to_string()];
         assert!(set_files(&files));
         assert_eq!(read(), Some(Content::Files(files)));
         assert!(set_text("whisker"));

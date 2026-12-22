@@ -1,4 +1,4 @@
-//! Ported from coucou-hook (Coucou, MIT License, (c) 2026 Louis Raillé), see NOTICE.md.
+//! Ported from coucou-hook (Coucou, MIT License, (c) 2026 Louis Raillé), see THIRD-PARTY-LICENSES.md.
 //! whisker-hook — the relay Claude Code (and every other agent) runs on each hook
 //! event.
 //!

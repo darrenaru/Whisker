@@ -1,5 +1,5 @@
 //! One careful writer for every config file Whisker touches — port of Coucou's
-//! config_file.rs (MIT, see NOTICE.md). The rules, applied once for all of
+//! config_file.rs (MIT, see THIRD-PARTY-LICENSES.md). The rules, applied once for all of
 //! them: read strictly (a file that does not parse is never replaced), refuse
 //! unexpected types, show a diff, take a dated backup that must succeed, check
 //! the files are still the ones the diff was made from, and write atomically.

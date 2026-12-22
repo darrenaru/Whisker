@@ -1,4 +1,4 @@
-// Ported from Coucou's agy_rules.rs (MIT, see NOTICE.md).
+// Ported from Coucou's agy_rules.rs (MIT, see THIRD-PARTY-LICENSES.md).
 // Antigravity's own `command(...)` rules, read from its config files, so the island only asks
 // about the shell commands Antigravity has no rule for (Settings → Agents → Antigravity →
 // Approve commands from the notch). Port of AgyPermissionRules.swift (Mac, PR #934), same

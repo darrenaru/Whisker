@@ -1,4 +1,4 @@
-// Ported from Coucou's session_window.rs (MIT, see NOTICE.md), Windows only.
+// Ported from Coucou's session_window.rs (MIT, see THIRD-PARTY-LICENSES.md), Windows only.
 // "Open terminal" brings the window a Claude Code session runs in to the front,
 // instead of opening its folder in VS Code (Mac 0.1.0: jump to the terminal).
 //

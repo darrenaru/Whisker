@@ -1,4 +1,4 @@
-// Relay server for whisker-hook. Ported from Coucou's pipe.rs (MIT, see NOTICE.md).
+// Relay server for whisker-hook. Ported from Coucou's pipe.rs (MIT, see THIRD-PARTY-LICENSES.md).
 //
 // The named pipe `\\.\pipe\whisker-<sid>`, one instance per connection. Every
 // hook event is forwarded to the island. `PermissionRequest` keeps its

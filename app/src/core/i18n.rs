@@ -194,7 +194,7 @@ const ID: &[(&str, &str)] = &[
     ("Allow / deny, on a card", "Izinkan / tolak, pada kartu"),
     ("Pick an answer, then send", "Pilih jawaban, lalu kirim"),
     ("Close the island", "Tutup island"),
-    ("Whisker is built on Coucou's code (MIT licence, see NOTICE.md). The cat is Whisker's own.", "Whisker dibangun dari kode Coucou (lisensi MIT, lihat NOTICE.md). Kucingnya milik Whisker sendiri."),
+    ("Whisker © 2026 Darren. Third-party licenses: see THIRD-PARTY-LICENSES.md.", "Whisker © 2026 Darren. Lisensi pihak ketiga: lihat THIRD-PARTY-LICENSES.md."),
     ("Could not turn on start with Windows.", "Gagal menyalakan mulai bersama Windows."),
     ("Could not turn off start with Windows.", "Gagal mematikan mulai bersama Windows."),
     ("Start a new Gemini CLI session to pick the hooks up.", "Mulai sesi Gemini CLI baru agar hook-nya terpakai."),

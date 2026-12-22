@@ -1,4 +1,4 @@
-//! Live diff — port of Coucou's core/diff.ts (DiffEngine.swift), MIT, see NOTICE.md.
+//! Live diff — port of Coucou's core/diff.ts (DiffEngine.swift), MIT, see THIRD-PARTY-LICENSES.md.
 //!
 //! Line diff (LCS) with 3-line context hunks for the Edit / MultiEdit / Write
 //! tool calls the hooks see. Beyond 200 KB or 4 000 lines, or when the LCS

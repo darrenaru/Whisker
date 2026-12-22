@@ -1,5 +1,5 @@
 //! Claude Code hook installation — port of Coucou's hooks.rs + config_file.rs
-//! (MIT, see NOTICE.md). The rules: read ~/.claude/settings.json strictly,
+//! (MIT, see THIRD-PARTY-LICENSES.md). The rules: read ~/.claude/settings.json strictly,
 //! merge without touching anybody else's hooks, show the diff, take a dated
 //! backup that must succeed, and write only after an explicit click — and only
 //! if the file is still the one the diff was made from.

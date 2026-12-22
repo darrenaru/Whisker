@@ -695,7 +695,7 @@ impl SettingsView {
             y += 34.0;
         }
         y += 20.0;
-        let credit = t("Whisker is built on Coucou's code (MIT licence, see NOTICE.md). The cat is Whisker's own.");
+        let credit = t("Whisker © 2026 Darren. Third-party licenses: see THIRD-PARTY-LICENSES.md.");
         let lines = c.wrap_lines(&credit, w, 11.5, W::NORMAL, 4);
         for (i, line) in lines.iter().enumerate() {
             c.text(line, x, y + i as f32 * 17.0, 11.5, W::NORMAL, col(DIM, 1.0));

@@ -1,11 +1,6 @@
-# Notices
-
-Whisker ports code from **Coucou** (https://github.com/louis-cfm/coucou), used under the MIT License below. Only code is reused: Coucou's name, its mascot, icons, sounds and images are not part of Whisker. Whisker's cat comes from the earlier Whisker app.
-
-```
 MIT License
 
-Copyright (c) 2026 Louis Raillé
+Copyright (c) 2026 Darren
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -24,4 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```

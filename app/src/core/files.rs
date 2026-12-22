@@ -1,6 +1,6 @@
 //! Files dropped on the island are copied into %LOCALAPPDATA%\Whisker\inbox,
 //! so the original is never touched and the copy survives the drag source
-//! going away — port of Coucou's files.rs (MIT, see NOTICE.md). Copies older
+//! going away — port of Coucou's files.rs (MIT, see THIRD-PARTY-LICENSES.md). Copies older
 //! than a week are swept. Only paths Windows delivered through a real drop
 //! (WM_DROPFILES) ever get here.
 

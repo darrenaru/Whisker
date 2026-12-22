@@ -1,4 +1,4 @@
-// Ported from Whisker's agy_approvals.rs (MIT, see NOTICE.md).
+// Ported from Whisker's agy_approvals.rs (MIT, see THIRD-PARTY-LICENSES.md).
 // Approve Antigravity commands from the island (Settings → Agents → Antigravity, off by
 // default). Port of the Mac's HookServer.agyApprovalGate (PR #934).
 //

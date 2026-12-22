@@ -1,6 +1,6 @@
 //! The chat in the island, whoever answers it — port of Coucou's chat.rs,
 //! claude.rs, claude_code.rs, openai_compat.rs and local_chat.rs (MIT, see
-//! NOTICE.md), on WinHTTP and without streaming.
+//! THIRD-PARTY-LICENSES.md), on WinHTTP and without streaming.
 //!
 //! The conversation is kept twice: in the wire format of the provider that
 //! answered last (Claude's carries thinking and web search blocks no other

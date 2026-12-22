@@ -1,5 +1,5 @@
 //! Hook and plugin installers for every agent other than Claude Code — port of
-//! Coucou's agents.rs (MIT, see NOTICE.md). Each agent is a list of file edits
+//! Coucou's agents.rs (MIT, see THIRD-PARTY-LICENSES.md). Each agent is a list of file edits
 //! handed to config_file.rs, which applies the rules once for all of them.
 //! What lives here is only *what* changes in each agent's config, and the
 //! command line that starts the relay in the shell that agent uses.

@@ -1,6 +1,6 @@
 //! The island: geometry, drawing and hit-testing — a port of Coucou's island
 //! views (island/island.ts, views/views.ts, core/layout.ts; MIT, see
-//! NOTICE.md) drawn with Direct2D, with Whisker's cat in place of Coucou's
+//! THIRD-PARTY-LICENSES.md) drawn with Direct2D, with Whisker's cat in place of Coucou's
 //! mascot. Immediate mode: every frame draws from `AppState` and records the
 //! clickable rectangles it drew.
 

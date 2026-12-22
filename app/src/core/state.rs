@@ -1,6 +1,6 @@
 //! The island's state and what hook events do to it — port of Coucou's
 //! core/state.ts, island/hooks.ts and the open/close half of island/island.ts
-//! (HookServer.processEvent on the Mac). MIT, see NOTICE.md.
+//! (HookServer.processEvent on the Mac). MIT, see THIRD-PARTY-LICENSES.md.
 //!
 //! Nothing here touches the OS: what must reach the relay (ack, decline, a
 //! decision) or the speakers is queued as an `Effect`, which the UI loop

@@ -1,4 +1,4 @@
-// Ported from Whisker's recap.rs (MIT, see NOTICE.md).
+// Ported from Whisker's recap.rs (MIT, see THIRD-PARTY-LICENSES.md).
 // Weekly recap history — port of RecapStore.swift.
 //
 // Every hook event the relay forwards also passes through here. A "turn" runs

@@ -1,5 +1,5 @@
 //! Island open/close state machine — port of Coucou's island/fsm.ts
-//! (IslandStateMachine.swift), MIT, see NOTICE.md.
+//! (IslandStateMachine.swift), MIT, see THIRD-PARTY-LICENSES.md.
 //!
 //! Timers are deadlines checked by `tick(now)`, so the UI loop drives them and
 //! tests can move time by hand.

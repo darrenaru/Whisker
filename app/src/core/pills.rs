@@ -1,5 +1,5 @@
 //! Every pill the island can show, and the agents behind them — port of
-//! Coucou's core/pills.ts and island/agents.ts (MIT, see NOTICE.md). Pill IDs
+//! Coucou's core/pills.ts and island/agents.ts (MIT, see THIRD-PARTY-LICENSES.md). Pill IDs
 //! are contract values (settings, hook routing): they never change.
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

@@ -1,6 +1,6 @@
 //! The Win32 calls the agent features need: who we are, who is on the other
 //! end of the relay pipe, which window a session runs in, and bringing it
-//! forward. Ported from Coucou's platform/windows.rs (MIT, see NOTICE.md).
+//! forward. Ported from Coucou's platform/windows.rs (MIT, see THIRD-PARTY-LICENSES.md).
 
 use std::collections::HashMap;
 use std::os::windows::io::RawHandle;
